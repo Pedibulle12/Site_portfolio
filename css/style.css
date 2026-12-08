@@ -62,7 +62,7 @@ footer{
     text-align: center;
 }
 
-.photo{
+.photo_hackeur{
     display: flex;
     background-position: center;
     width: auto;
@@ -70,7 +70,7 @@ footer{
 
 }
 
-.gros_bloc_la{
+/*.gros_bloc_la{
     display: grid;
     grid-template-columns: 1fr 1fr;
     justify-self: center;
@@ -85,30 +85,41 @@ footer{
     padding: 0;
     max-width: 100%;
     min-width: 30em;
+}*/
+
+.gros_bloc_la{
+    display: flex;
+    color: black;
+    background-color: white;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    padding-top: 1em;
+    padding-left: 0.4em;
 }
 
 #cv{
-    width: 37.835372em;
-    height: 53.497em;
-    margin-left: 0;
-    margin-right: 0;
+    padding: 0;
+    margin: auto;
+}
+
+.photo{
+    width: 37em;
+    height: auto;
 }
 
 .texte_titre_pres{
     flex-direction: column;
     color: black;
     padding: 0;
-    margin-top: 2em;
+    margin-left: 13em;
 }
 
 .texte_pres{
     text-align: center;
     text-wrap: wrap;
     font-size: 1.3rem;
-    max-width: 25em;
-    margin-left: auto;
-    margin-right: auto;
-
+    max-width: 20em;
 }
 
 .titre_pres{
