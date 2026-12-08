@@ -118,26 +118,27 @@ footer{
 
 /*--------------PROJETS-----------*/
 
-.projets{
-    display: grid;
-    border: 0.01em solid;
-    color: black;
-    padding: 0;
-    flex-direction: column;
-}
-
 .titre_projets{
     text-align: center;
 }
 
 .liste_projets{
-    list-style: none;
-    max-width: fit-content;
+    display: flex;
+    flex-direction: row;
+    border: 0.1em solid;
+    color: black;
+    flex-wrap: wrap;
+    margin: 3em;
+    padding: 3em;
+    justify-content: center;
 }
 
 .projet{
-    border: 0.01em solid;
     flex-direction: column;
+    text-align: center;
+    padding: 1em;
+    border: 0.1em solid;
+    color: black;
 }
 
 .classe_liens {
