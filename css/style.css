@@ -1,5 +1,9 @@
 * { box-sizing: border-box;}
 
+a:hover{
+    text-decoration: underline;
+}
+
 /* -------------NAVIGATION-------------- */
 
 nav {
@@ -48,7 +52,8 @@ div{
 }
 
 footer{
-    background-color: black;padding: 1em;
+    background-color: black;
+    padding: 1em;
     color: white;
     text-align: center;
 }
@@ -66,45 +71,73 @@ footer{
 }
 
 .gros_bloc_la{
-    display: flex;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    justify-self: center;
     color: black;
-    flex-direction: row;
-    margin: 6em;
-    height: 70em;
+    flex-direction: column;
+    flex-wrap: wrap;
+    width: 80em;
+    height: 55em;
+    margin: 5em;
     background-color: white;
-    flex: 1 1 300px;
-    padding: 1em;
-    margin-top: 5em;
     box-shadow: rgba(0, 0, 0, 0.06) 0px 1px 1px 0px, rgba(0, 0, 0, 0.2) 0px 2px 5px 0px;
+    padding: 0;
+    max-width: 100%;
+    min-width: 30em;
 }
 
 #cv{
-    width: 31.0126em;
-    height: 43.85em;
-    justify-content: right;
-    margin-top: 4em;
-    margin-right: 3em;
+    width: 37.835372em;
+    height: 53.497em;
+    margin-left: 0;
+    margin-right: 0;
 }
 
 .texte_titre_pres{
     flex-direction: column;
     color: black;
-    margin-top: -11em;
+    padding: 0;
+    margin-top: 2em;
 }
 
 .texte_pres{
+    text-align: center;
     text-wrap: wrap;
-    font-size: large;
-    border: 0.01em solid;
-    width: 50em;
-    max-width: fit-content;
-    flex: 1 1 300px;
-    flex-direction: column;
+    font-size: 1.3rem;
+    max-width: 25em;
+    margin-left: auto;
+    margin-right: auto;
+
 }
 
 .titre_pres{
     font-size: 2rem;
     text-align: center;
+}
+
+/*--------------PROJETS-----------*/
+
+.projets{
+    display: grid;
+    border: 0.01em solid;
+    color: black;
+    padding: 0;
+    flex-direction: column;
+}
+
+.titre_projets{
+    text-align: center;
+}
+
+.liste_projets{
+    list-style: none;
+    max-width: fit-content;
+}
+
+.projet{
+    border: 0.01em solid;
+    flex-direction: column;
 }
 
 .classe_liens {
